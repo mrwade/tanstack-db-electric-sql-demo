@@ -65,6 +65,11 @@ Apply the Prisma schema to your local PostgreSQL instance:
 pnpm db:migrate dev
 ```
 
+Create the prisma schema file:
+```bash
+pnpm db:generate
+```
+
 ### 5. Run the App
 
 Start the development server:
